@@ -145,6 +145,12 @@ export const knowledge: KnowledgeItem[] = [
   },
   {
     type: "person",
+    name: "Shompa",
+    content:
+      "Picchi Good girl from gopalpur,married a chattraleagure leader. she is very good at cooking and cleaning.",
+  },
+  {
+    type: "person",
     name: "Ratul",
     content: "Works at Akij Group. Close friend of Shohan. Good person",
   },
