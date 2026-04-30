@@ -1,0 +1,10 @@
+{
+  "name": "Unimate — AI companion",
+  "short_name": "Unimate",
+  "description": "Listener, mentor, advisor, friend — calm AI chat for everyday conversations.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#4f46e5",
+  "icons": [{ "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
